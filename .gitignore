@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+cmake-build-*/
+out/
+bin/
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# Generated reports (keep directory structure)
+reports/*.csv
+!reports/.gitkeep
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
